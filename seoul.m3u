@@ -5,8 +5,24 @@ https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8
 https://listen.moe/kpop/fallback
 #EXTINF:-1 ,Korean city pop
 http://65.21.61.215:8000/citypoptwo
+#EXTINF:-1,BOX: KPOP Radio
+https://boxradio-edge-00.streamafrica.net/kpop
+#EXTINF:-1,K-Pop Workout
+https://live.mystreaming.net/uber/sportifykpop/playlist.m3u8
+#EXTINF:-1,Radio City - K-Pop
+https://play.global.audio/citykpop.aac
+#EXTINF:-1,Cantopop Love Songs
+https://live.mystreaming.net/uber/lrcantopop/playlist.m3u8
+#EXTINF:-1,The Bridge 華語 HITS
+https://das-edge11-live365-dal03.cdnstream.com/a57743
+#EXTINF:-1,亚洲经典
+https://lhttp.qingting.fm/live/5021912/64k.mp3
 #EXTINF:-1 radio="true" tvg-name="AI潮流音乐台·Big Radio" tvg-logo="https://radio.0472.org/?id=1173&logo" group-title="河南",AI潮流音乐台·Big Radio
 https://radio.0472.org/?id=1173
+#EXTINF:-1,厦门音乐广播
+http://ls.qingting.fm/live/1739.m3u8
+#EXTINF:-1,吉林音乐
+https://lhttp.qingting.fm/live/1831/64k.mp3
 #EXTINF:-1,KBS 1라디오
 https://radio.bsod.kr/stream?stn=kbs&ch=1radio
 #EXTINF:-1,KBS 2라디오
