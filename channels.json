@@ -2,8 +2,13 @@
   "channels": [
     {
       "tag": "🎶 가요",
-      "name": "洹몃",
-      "streamUrl": "http://live09.inlive.co.kr:11520"
+      "name": "鍮鍮裕ㅼ",
+      "streamUrl": "http://live10.inlive.co.kr:10190"
+    },
+    {
+      "tag": "🎶 가요",
+      "name": "7080, 寃쎌",
+      "streamUrl": "http://live07.inlive.co.kr:18430"
     },
     {
       "tag": "🎶 가요",
@@ -62,18 +67,18 @@
     },
     {
       "tag": "🎤 노래",
-      "name": "baby frog",
-      "streamUrl": "http://live10.inlive.co.kr:13980"
-    },
-    {
-      "tag": "🎤 노래",
       "name": "Inlive_Station",
       "streamUrl": "http://live07.inlive.co.kr:14000"
     },
     {
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
-      "streamUrl": "http://live07.inlive.co.kr:22660"
+      "streamUrl": "http://live03.inlive.co.kr:11250"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "24",
+      "streamUrl": "http://live07.inlive.co.kr:14390"
     },
     {
       "tag": "📻 추억음악",
@@ -82,8 +87,8 @@
     },
     {
       "tag": "📻 추억음악",
-      "name": "異",
-      "streamUrl": "http://live09.inlive.co.kr:12640"
+      "name": "Inlive_Station",
+      "streamUrl": "http://live07.inlive.co.kr:22660"
     },
     {
       "tag": "📻 추억음악",
@@ -97,18 +102,8 @@
     },
     {
       "tag": "📻 추억음악",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live03.inlive.co.kr:11250"
-    },
-    {
-      "tag": "📻 추억음악",
       "name": "..",
       "streamUrl": "http://live07.inlive.co.kr:14320"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "24",
-      "streamUrl": "http://live07.inlive.co.kr:14390"
     },
     {
       "tag": "📻 추억음악",
@@ -147,13 +142,13 @@
     },
     {
       "tag": "🎹 연주",
-      "name": "怨",
-      "streamUrl": "http://live07.inlive.co.kr:14520"
+      "name": "Inlive_Station",
+      "streamUrl": "http://live09.inlive.co.kr:18070"
     },
     {
       "tag": "🎹 연주",
-      "name": "留瑜댁",
-      "streamUrl": "http://live10.inlive.co.kr:13230"
+      "name": "Inlive_Station",
+      "streamUrl": "http://live10.inlive.co.kr:10280"
     },
     {
       "tag": "🎹 연주",
@@ -219,11 +214,6 @@
       "tag": "재즈",
       "name": "Jazz Groove",
       "streamUrl": "http://live06.inlive.co.kr:11990"
-    },
-    {
-      "tag": "재즈",
-      "name": "hours that never end",
-      "streamUrl": "http://live06.inlive.co.kr:12650"
     }
   ]
 }
