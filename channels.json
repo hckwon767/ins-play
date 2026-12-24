@@ -2,8 +2,23 @@
   "channels": [
     {
       "tag": "🎶 가요",
-      "name": "~怨",
-      "streamUrl": "http://live10.inlive.co.kr:16520"
+      "name": "Let It Grow",
+      "streamUrl": "http://live09.inlive.co.kr:10630"
+    },
+    {
+      "tag": "🎶 가요",
+      "name": "Inlive_Station",
+      "streamUrl": "http://live07.inlive.co.kr:14600"
+    },
+    {
+      "tag": "🎶 가요",
+      "name": "洹몃",
+      "streamUrl": "http://live09.inlive.co.kr:11520"
+    },
+    {
+      "tag": "🎶 가요",
+      "name": "SL",
+      "streamUrl": "http://pb1.inlive.co.kr:10050"
     },
     {
       "tag": "🎶 가요",
@@ -12,18 +27,13 @@
     },
     {
       "tag": "🎶 가요",
-      "name": "Let It Grow",
-      "streamUrl": "http://live09.inlive.co.kr:10630"
+      "name": "~怨",
+      "streamUrl": "http://live10.inlive.co.kr:16520"
     },
     {
       "tag": "🎶 가요",
       "name": "Tears Song",
       "streamUrl": "http://live07.inlive.co.kr:11090"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "SL",
-      "streamUrl": "http://pb1.inlive.co.kr:10050"
     },
     {
       "tag": "🎶 가요",
@@ -72,13 +82,13 @@
     },
     {
       "tag": "📻 추억음악",
-      "name": "AI",
-      "streamUrl": "http://live07.inlive.co.kr:14320"
+      "name": "Old Record ",
+      "streamUrl": "http://live07.inlive.co.kr:12190"
     },
     {
       "tag": "📻 추억음악",
-      "name": "異",
-      "streamUrl": "http://live09.inlive.co.kr:12640"
+      "name": "Inlive_Station",
+      "streamUrl": "http://live10.inlive.co.kr:12580"
     },
     {
       "tag": "📻 추억음악",
@@ -88,12 +98,22 @@
     {
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
-      "streamUrl": "http://live07.inlive.co.kr:13500"
+      "streamUrl": "http://live09.inlive.co.kr:10520"
     },
     {
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
-      "streamUrl": "http://live07.inlive.co.kr:15800"
+      "streamUrl": "http://live03.inlive.co.kr:10740"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Inlive_Station",
+      "streamUrl": "http://live03.inlive.co.kr:17260"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "AI",
+      "streamUrl": "http://live07.inlive.co.kr:14320"
     },
     {
       "tag": "📻 추억음악",
@@ -104,6 +124,16 @@
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
       "streamUrl": "http://live07.inlive.co.kr:22660"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "異",
+      "streamUrl": "http://live09.inlive.co.kr:12640"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Inlive_Station",
+      "streamUrl": "http://live07.inlive.co.kr:15800"
     },
     {
       "tag": "📻 추억음악",
@@ -141,26 +171,6 @@
       "streamUrl": "http://live03.inlive.co.kr:11250"
     },
     {
-      "tag": "📻 추억음악",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live09.inlive.co.kr:12930"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "戮吏",
-      "streamUrl": "http://live07.inlive.co.kr:12580"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "7080媛",
-      "streamUrl": "http://live09.inlive.co.kr:15370"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "異",
-      "streamUrl": "http://live06.inlive.co.kr:10960"
-    },
-    {
       "tag": "🎹 연주",
       "name": "Inlive_Station",
       "streamUrl": "http://live09.inlive.co.kr:18070"
@@ -168,7 +178,7 @@
     {
       "tag": "🎹 연주",
       "name": "Inlive_Station",
-      "streamUrl": "http://live09.inlive.co.kr:10270"
+      "streamUrl": "http://live07.inlive.co.kr:14520"
     },
     {
       "tag": "🎹 연주",
@@ -212,11 +222,6 @@
     },
     {
       "tag": "락&메탈",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live03.inlive.co.kr:12600"
-    },
-    {
-      "tag": "락&메탈",
       "name": "ARTNeo &#039;N metallic progressive ..",
       "streamUrl": "http://live06.inlive.co.kr:11480"
     },
@@ -229,11 +234,6 @@
       "tag": "락&메탈",
       "name": "nonstopMUSIC2 而⑦몃━/",
       "streamUrl": "http://live06.inlive.co.kr:12030"
-    },
-    {
-      "tag": "재즈",
-      "name": "_",
-      "streamUrl": "http://live10.inlive.co.kr:13910"
     },
     {
       "tag": "재즈",
