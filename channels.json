@@ -2,28 +2,13 @@
   "channels": [
     {
       "tag": "🎶 가요",
+      "name": "SL",
+      "streamUrl": "http://pb1.inlive.co.kr:10050"
+    },
+    {
+      "tag": "🎶 가요",
       "name": "~怨",
       "streamUrl": "http://live10.inlive.co.kr:16520"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "\u000e\u000e",
-      "streamUrl": "http://live10.inlive.co.kr:10180"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live03.inlive.co.kr:15700"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "rock and pop",
-      "streamUrl": "http://live06.inlive.co.kr:11880"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live03.inlive.co.kr:13560"
     },
     {
       "tag": "🎶 가요",
@@ -32,23 +17,8 @@
     },
     {
       "tag": "🎶 가요",
-      "name": "釉猷⑤Ц ",
-      "streamUrl": "http://live03.inlive.co.kr:12240"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "而ㅽ쇳κ린",
-      "streamUrl": "http://live10.inlive.co.kr:11140"
-    },
-    {
-      "tag": "🎶 가요",
       "name": "Inlive_Station",
       "streamUrl": "http://live07.inlive.co.kr:14600"
-    },
-    {
-      "tag": "🎶 가요",
-      "name": "SL",
-      "streamUrl": "http://pb1.inlive.co.kr:10050"
     },
     {
       "tag": "🎶 가요",
@@ -82,23 +52,8 @@
     },
     {
       "tag": "🎤 노래",
-      "name": "LIVE",
-      "streamUrl": "http://live07.inlive.co.kr:12860"
-    },
-    {
-      "tag": "🎤 노래",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live03.inlive.co.kr:12840"
-    },
-    {
-      "tag": "🎤 노래",
-      "name": "媛",
-      "streamUrl": "http://live09.inlive.co.kr:10770"
-    },
-    {
-      "tag": "🎤 노래",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live10.inlive.co.kr:12670"
+      "name": "CHANEL~",
+      "streamUrl": "http://live09.inlive.co.kr:10740"
     },
     {
       "tag": "🎤 노래",
@@ -108,42 +63,7 @@
     {
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
-      "streamUrl": "http://pb2.inlive.co.kr:10130"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "異",
-      "streamUrl": "http://live06.inlive.co.kr:10360"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "諛⑹ν댁以",
-      "streamUrl": "http://live03.inlive.co.kr:10750"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "Comfort",
-      "streamUrl": "http://live07.inlive.co.kr:12570"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "媛",
-      "streamUrl": "http://live09.inlive.co.kr:10130"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live10.inlive.co.kr:11910"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "Inlive_Station",
-      "streamUrl": "http://relay1.inlive.co.kr:10050"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "Jung Ju Young Golden Pop",
-      "streamUrl": "http://live03.inlive.co.kr:19700"
+      "streamUrl": "http://live09.inlive.co.kr:12120"
     },
     {
       "tag": "📻 추억음악",
@@ -152,18 +72,33 @@
     },
     {
       "tag": "📻 추억음악",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live07.inlive.co.kr:15800"
-    },
-    {
-      "tag": "📻 추억음악",
-      "name": "Old Record ",
-      "streamUrl": "http://live07.inlive.co.kr:12190"
+      "name": "異",
+      "streamUrl": "http://live10.inlive.co.kr:12910"
     },
     {
       "tag": "📻 추억음악",
       "name": "Inlive_Station",
       "streamUrl": "http://live07.inlive.co.kr:22660"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Inlive_Station",
+      "streamUrl": "http://relay1.inlive.co.kr:10050"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Inlive_Station",
+      "streamUrl": "http://live10.inlive.co.kr:11910"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Jung Ju Young Golden Pop",
+      "streamUrl": "http://live03.inlive.co.kr:19700"
+    },
+    {
+      "tag": "📻 추억음악",
+      "name": "Inlive_Station",
+      "streamUrl": "http://live07.inlive.co.kr:15800"
     },
     {
       "tag": "📻 추억음악",
@@ -197,43 +132,13 @@
     },
     {
       "tag": "🎹 연주",
-      "name": "New Age &amp; Piano Strings",
-      "streamUrl": "http://live10.inlive.co.kr:12710"
-    },
-    {
-      "tag": "🎹 연주",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live09.inlive.co.kr:18070"
-    },
-    {
-      "tag": "🎹 연주",
-      "name": "利寃⑤낫",
-      "streamUrl": "http://live10.inlive.co.kr:13120"
-    },
-    {
-      "tag": "🎹 연주",
       "name": "留瑜댁",
       "streamUrl": "http://live10.inlive.co.kr:13230"
     },
     {
       "tag": "🎹 연주",
-      "name": "媛怨",
-      "streamUrl": "http://live06.inlive.co.kr:13570"
-    },
-    {
-      "tag": "🎹 연주",
       "name": "AI",
       "streamUrl": "http://live07.inlive.co.kr:14320"
-    },
-    {
-      "tag": "🎹 연주",
-      "name": "Inlive_Station",
-      "streamUrl": "http://live06.inlive.co.kr:10320"
-    },
-    {
-      "tag": "🎹 연주",
-      "name": "...",
-      "streamUrl": "http://live09.inlive.co.kr:12480"
     },
     {
       "tag": "🎹 연주",
@@ -277,6 +182,11 @@
     },
     {
       "tag": "락&메탈",
+      "name": "硫",
+      "streamUrl": "http://live03.inlive.co.kr:15760"
+    },
+    {
+      "tag": "락&메탈",
       "name": "Ex",
       "streamUrl": "http://live09.inlive.co.kr:12870"
     },
@@ -284,11 +194,6 @@
       "tag": "락&메탈",
       "name": "Inlive_Station",
       "streamUrl": "http://live10.inlive.co.kr:11110"
-    },
-    {
-      "tag": "락&메탈",
-      "name": "硫",
-      "streamUrl": "http://live03.inlive.co.kr:15760"
     },
     {
       "tag": "락&메탈",
@@ -307,8 +212,8 @@
     },
     {
       "tag": "재즈",
-      "name": "hours that never end",
-      "streamUrl": "http://live06.inlive.co.kr:12650"
+      "name": "nevertheless",
+      "streamUrl": "http://live07.inlive.co.kr:19250"
     },
     {
       "tag": "재즈",
